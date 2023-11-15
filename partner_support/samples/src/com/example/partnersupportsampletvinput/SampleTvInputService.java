@@ -324,7 +324,7 @@ public class SampleTvInputService extends TvInputService {
         return info;
     }
 
-    @Override
+    /*@Override
     public TvInputInfo onHdmiDeviceAdded(HdmiDeviceInfo deviceInfo) {
         super.onHdmiDeviceAdded(deviceInfo);
         int phyAddr = deviceInfo.getPhysicalAddress();
@@ -351,7 +351,7 @@ public class SampleTvInputService extends TvInputService {
         mHardware = mTvInputManager.acquireTvInputHardware(device_id, info, mHardwareCallback);
         Log.e(TAG, "+++++++++++ acquire HDMI TvInputHardware done. +++++++++++ " + info.toString());
         return info;
-    }
+    }*/
 
     private ResolveInfo getResolveInfo(String clazz_name) {
         if (TextUtils.isEmpty(clazz_name))
