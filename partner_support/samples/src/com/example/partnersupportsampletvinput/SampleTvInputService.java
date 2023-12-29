@@ -172,6 +172,7 @@ public class SampleTvInputService extends TvInputService {
         Log.d(TAG, "onDestroy() in");
         if (mHomeKeyEventBroadCastReceiver != null)
             unregisterReceiver(mHomeKeyEventBroadCastReceiver);
+        System.exit(0);
     }
 
     @Override
